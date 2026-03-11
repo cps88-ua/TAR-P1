@@ -1,0 +1,2 @@
+Invoking command in '/workspace/ros2_ws/src/interfaz/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/interfaz/install/interfaz
+Invoked command in '/workspace/ros2_ws/src/interfaz/build/interfaz' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/interfaz/install/interfaz

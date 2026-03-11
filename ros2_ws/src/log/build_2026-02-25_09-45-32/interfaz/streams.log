@@ -1,0 +1,42 @@
+[0.023s] Invoking command in '/workspace/ros2_ws/src/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/install/interfaz
+[0.347s] -- The C compiler identification is GNU 11.4.0
+[0.501s] -- The CXX compiler identification is GNU 11.4.0
+[0.522s] -- Detecting C compiler ABI info
+[0.616s] -- Detecting C compiler ABI info - done
+[0.622s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.623s] -- Detecting C compile features
+[0.625s] -- Detecting C compile features - done
+[0.632s] -- Detecting CXX compiler ABI info
+[0.727s] -- Detecting CXX compiler ABI info - done
+[0.737s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.737s] -- Detecting CXX compile features
+[0.737s] -- Detecting CXX compile features - done
+[0.756s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.952s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.117s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.225s] -- Added test 'lint_cmake' to check CMake code style
+[1.229s] -- Added test 'xmllint' to check XML markup files
+[1.232s] -- Configuring done
+[1.236s] -- Generating done
+[1.238s] -- Build files have been written to: /workspace/ros2_ws/src/build/interfaz
+[1.242s] Invoked command in '/workspace/ros2_ws/src/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake /workspace/ros2_ws/src/interfaz -DCMAKE_INSTALL_PREFIX=/workspace/ros2_ws/src/install/interfaz
+[1.245s] Invoking command in '/workspace/ros2_ws/src/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/src/build/interfaz -- -j5 -l5
+[1.286s] Invoked command in '/workspace/ros2_ws/src/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --build /workspace/ros2_ws/src/build/interfaz -- -j5 -l5
+[1.297s] Invoking command in '/workspace/ros2_ws/src/build/interfaz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/src/build/interfaz
+[1.305s] -- Install configuration: ""
+[1.305s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/ament_index/resource_index/package_run_dependencies/interfaz
+[1.305s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/ament_index/resource_index/parent_prefix_path/interfaz
+[1.305s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/environment/ament_prefix_path.sh
+[1.305s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/environment/ament_prefix_path.dsv
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/environment/path.sh
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/environment/path.dsv
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/local_setup.bash
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/local_setup.sh
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/local_setup.zsh
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/local_setup.dsv
+[1.306s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/package.dsv
+[1.307s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/ament_index/resource_index/packages/interfaz
+[1.307s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/cmake/interfazConfig.cmake
+[1.307s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/cmake/interfazConfig-version.cmake
+[1.307s] -- Installing: /workspace/ros2_ws/src/install/interfaz/share/interfaz/package.xml
+[1.310s] Invoked command in '/workspace/ros2_ws/src/build/interfaz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/workspace/ros2_ws/install/servicio_suma:/opt/ros/humble /usr/bin/cmake --install /workspace/ros2_ws/src/build/interfaz

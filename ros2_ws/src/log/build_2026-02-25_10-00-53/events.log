@@ -1,0 +1,6 @@
+[0.000000] (-) TimerEvent: {}
+[0.000890] (-) JobUnselected: {'identifier': 'interfaz'}
+[0.000960] (-) JobUnselected: {'identifier': 'interfaz_servicio_suma'}
+[0.000982] (-) JobUnselected: {'identifier': 'primer_paquete'}
+[0.001002] (-) JobUnselected: {'identifier': 'servicio_suma'}
+[0.001487] (-) EventReactorShutdown: {}

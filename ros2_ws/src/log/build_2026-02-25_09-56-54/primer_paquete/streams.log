@@ -1,0 +1,34 @@
+[1.086s] Invoking command in '/workspace/ros2_ws/src/primer_paquete': PYTHONPATH=/workspace/ros2_ws/src/build/primer_paquete/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/primer_paquete build --build-base /workspace/ros2_ws/src/build/primer_paquete/build install --record /workspace/ros2_ws/src/build/primer_paquete/install.log --single-version-externally-managed install_data
+[1.356s] running egg_info
+[1.356s] creating ../build/primer_paquete/primer_paquete.egg-info
+[1.356s] writing ../build/primer_paquete/primer_paquete.egg-info/PKG-INFO
+[1.356s] writing dependency_links to ../build/primer_paquete/primer_paquete.egg-info/dependency_links.txt
+[1.357s] writing entry points to ../build/primer_paquete/primer_paquete.egg-info/entry_points.txt
+[1.357s] writing requirements to ../build/primer_paquete/primer_paquete.egg-info/requires.txt
+[1.357s] writing top-level names to ../build/primer_paquete/primer_paquete.egg-info/top_level.txt
+[1.357s] writing manifest file '../build/primer_paquete/primer_paquete.egg-info/SOURCES.txt'
+[1.359s] reading manifest file '../build/primer_paquete/primer_paquete.egg-info/SOURCES.txt'
+[1.359s] adding license file 'LICENSE'
+[1.361s] writing manifest file '../build/primer_paquete/primer_paquete.egg-info/SOURCES.txt'
+[1.362s] running build
+[1.362s] running build_py
+[1.362s] creating /workspace/ros2_ws/src/build/primer_paquete/build
+[1.362s] creating /workspace/ros2_ws/src/build/primer_paquete/build/lib
+[1.363s] creating /workspace/ros2_ws/src/build/primer_paquete/build/lib/primer_paquete
+[1.364s] copying primer_paquete/__init__.py -> /workspace/ros2_ws/src/build/primer_paquete/build/lib/primer_paquete
+[1.364s] running install
+[1.364s] running install_lib
+[1.364s] creating /workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages/primer_paquete
+[1.364s] copying /workspace/ros2_ws/src/build/primer_paquete/build/lib/primer_paquete/__init__.py -> /workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages/primer_paquete
+[1.364s] byte-compiling /workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages/primer_paquete/__init__.py to __init__.cpython-310.pyc
+[1.365s] running install_data
+[1.365s] creating /workspace/ros2_ws/src/install/primer_paquete/share/ament_index
+[1.365s] creating /workspace/ros2_ws/src/install/primer_paquete/share/ament_index/resource_index
+[1.365s] creating /workspace/ros2_ws/src/install/primer_paquete/share/ament_index/resource_index/packages
+[1.365s] copying resource/primer_paquete -> /workspace/ros2_ws/src/install/primer_paquete/share/ament_index/resource_index/packages
+[1.366s] copying package.xml -> /workspace/ros2_ws/src/install/primer_paquete/share/primer_paquete
+[1.366s] running install_egg_info
+[1.367s] Copying ../build/primer_paquete/primer_paquete.egg-info to /workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages/primer_paquete-0.0.0-py3.10.egg-info
+[1.369s] running install_scripts
+[1.391s] writing list of installed files to '/workspace/ros2_ws/src/build/primer_paquete/install.log'
+[1.420s] Invoked command in '/workspace/ros2_ws/src/primer_paquete' returned '0': PYTHONPATH=/workspace/ros2_ws/src/build/primer_paquete/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/src/install/primer_paquete/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/primer_paquete build --build-base /workspace/ros2_ws/src/build/primer_paquete/build install --record /workspace/ros2_ws/src/build/primer_paquete/install.log --single-version-externally-managed install_data
